@@ -1,4 +1,4 @@
-# Connect Sphere
+# CodeAlpha Social Media Platform
 
 A modern, full-stack social networking web application built with Next.js 16, Supabase, and TypeScript. Connect Sphere enables users to create profiles, share posts, follow others, and engage through likes, comments, and real-time notifications — designed for small to mid-scale communities.
 
